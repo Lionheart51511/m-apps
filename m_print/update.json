@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.2",
   "apkUrl": "https://raw.githubusercontent.com/Lionheart51511/m-apps/main/m_print/m_print.apk",
-  "notes": "وش وضهر (تلقائي ويدوي)، صفحتين أو ٤ في الوش، ووضع الكتيب"
+  "notes": "طباعة أكتر من PDF وأكتر من صورة مع بعض في قائمة واحدة"
 }
