@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "2.0",
+  "versionCode": 5,
+  "versionName": "2.1",
   "apkUrl": "https://raw.githubusercontent.com/Lionheart51511/m-apps/main/m_print/m_print.apk",
-  "notes": "قائمة طباعة بترتيب ومسح ملف ملف، وضع طباعة واحد، وصفات جاهزة، طابور يعيد لوحده، كاميرا وWord وتوفير حبر"
+  "notes": "مكان تغذية الورق Paper source والافتراضي MP Tray، نموذج جاهز وش بس A4، الافتراضي A4 وش وضهر، والتحديثات في Tab لوحدها"
 }
